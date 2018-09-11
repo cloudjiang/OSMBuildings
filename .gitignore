@@ -1,6 +1,5 @@
 .DS_Store
 .idea
-.vscode
 npm-debug.log
 
 _scratch
@@ -18,3 +17,4 @@ build/temp
 
 # Docs
 out
+config.bat

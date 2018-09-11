@@ -18,7 +18,7 @@
   },
   "scripts": {
     "docs": "documentation build src/index.js -f json -o docs/docs.json --sort-order 'alpha'",
-    "build": "node build.js"
+    "build": "node init && node build.js"
   },
   "dependencies": {
     "parse-svg-path": "^0.1.2",

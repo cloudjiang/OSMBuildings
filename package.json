@@ -19,7 +19,7 @@
   "scripts": {
     "docs": "documentation build src/index.js -f json -o docs/docs.json --sort-order 'alpha'",
     "webpack": "webpack --mode development --entry ./src/icons/triangulateSVG.js --output-path ./lib --output-filename triangulateSVG.js",
-    "build": "node build.js"
+    "build": "node init && node build.js"
   },
   "dependencies": {
     "parse-svg-path": "^0.1.2",
